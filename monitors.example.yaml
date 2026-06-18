@@ -1,0 +1,15 @@
+monitors:
+  - name: Chainlog Server
+    url: https://chainlog.example.com/health
+    expected_status: 200
+    timeout: 5
+    method: GET
+  - name: EdgePower Coordinator
+    url: https://edgepower.example.com/health
+    expected_status: 200
+    timeout: 3
+    method: HEAD
+  - name: Discord Bot Health
+    url: https://discord-bot.example.com/healthz
+    expected_status: 204
+    timeout: 5
